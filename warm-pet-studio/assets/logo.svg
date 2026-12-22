@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- 暖奶油棚拍圆章底色 -->
+    <radialGradient id="studioCreamBg" cx="50%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="58%" stop-color="#F5EFE3"/>
+      <stop offset="100%" stop-color="#E5D7C0"/>
+    </radialGradient>
+    <!-- 中国红与暖金双色描边 -->
+    <linearGradient id="collarRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6B945"/>
+      <stop offset="36%" stop-color="#B52B2E"/>
+      <stop offset="72%" stop-color="#8F1F23"/>
+      <stop offset="100%" stop-color="#C87A3E"/>
+    </linearGradient>
+    <!-- 肉垫暖绒渐变 -->
+    <linearGradient id="pawCrimson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D13F42"/>
+      <stop offset="60%" stop-color="#B52B2E"/>
+      <stop offset="100%" stop-color="#841D20"/>
+    </linearGradient>
+    <linearGradient id="pawAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DB9151"/>
+      <stop offset="100%" stop-color="#A65E2A"/>
+    </linearGradient>
+    <linearGradient id="ballYellow" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#F6D86E"/>
+      <stop offset="55%" stop-color="#E6B945"/>
+      <stop offset="100%" stop-color="#C28E20"/>
+    </linearGradient>
+    <clipPath id="badgeInnerClip">
+      <circle cx="64" cy="64" r="47.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- 外圈徽章（透明外底，四周保留约 10% 安全留白，浅深双主题均有高对比） -->
+  <circle cx="64" cy="64" r="51" fill="url(#studioCreamBg)" stroke="url(#collarRim)" stroke-width="3.2"/>
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#261E18" stroke-opacity="0.14" stroke-width="1"/>
+
+  <g clip-path="url(#badgeInnerClip)">
+    <!-- 棚拍柔和地面弧影 -->
+    <ellipse cx="64" cy="100" rx="48" ry="18" fill="#E8DCC8" fill-opacity="0.72"/>
+    <ellipse cx="56" cy="91" rx="22" ry="4.6" fill="#594330" fill-opacity="0.14"/>
+    <ellipse cx="86" cy="87" rx="11" ry="2.8" fill="#594330" fill-opacity="0.16"/>
+
+    <!-- 居中暖绒萌宠肉垫（呼应雪纳瑞红毛衣、狸花琥珀与奶牛炭棕） -->
+    <g transform="translate(55, 62)">
+      <!-- 主掌垫 -->
+      <path d="M-19 10 C-20 1 -10 -7 0 -7 C10 -7 20 1 19 10 C18 19 10 22 4 19 C1.5 17.8 -1.5 17.8 -4 19 C-10 22 -18 19 -19 10 Z" fill="url(#pawCrimson)" stroke="#261E18" stroke-opacity="0.18" stroke-width="0.9"/>
+      <!-- 掌垫高光 -->
+      <ellipse cx="-6.5" cy="4.5" rx="4.2" ry="2.1" transform="rotate(-24 -6.5 4.5)" fill="#FFFBF7" fill-opacity="0.28"/>
+
+      <!-- 四枚趾垫 -->
+      <ellipse cx="-18.5" cy="-9" rx="6.2" ry="8.0" transform="rotate(-28 -18.5 -9)" fill="#261E18"/>
+      <ellipse cx="-6.5" cy="-19.5" rx="6.2" ry="8.6" transform="rotate(-8 -6.5 -19.5)" fill="url(#pawAmber)"/>
+      <ellipse cx="7.5" cy="-19" rx="6.2" ry="8.6" transform="rotate(10 7.5 -19)" fill="url(#pawAmber)"/>
+      <ellipse cx="19" cy="-8.5" rx="6.0" ry="7.8" transform="rotate(28 19 -8.5)" fill="#261E18"/>
+
+      <!-- 趾垫微光点 -->
+      <circle cx="-19.5" cy="-12" r="1.4" fill="#FFFBF7" fill-opacity="0.24"/>
+      <circle cx="-7.5" cy="-22.5" r="1.5" fill="#FFFBF7" fill-opacity="0.34"/>
+      <circle cx="6.2" cy="-22" r="1.5" fill="#FFFBF7" fill-opacity="0.34"/>
+      <circle cx="17.8" cy="-11.5" r="1.3" fill="#FFFBF7" fill-opacity="0.24"/>
+    </g>
+
+    <!-- 右下角彩色星星皮球 -->
+    <g transform="translate(86, 75)">
+      <circle cx="0" cy="0" r="12.5" fill="url(#ballYellow)" stroke="#261E18" stroke-opacity="0.2" stroke-width="0.8"/>
+      <!-- 釉蓝弧形条带 -->
+      <path d="M-11.2 -5.5 C-5.5 -2.5 5.5 -2.5 11.2 -5.5 C12.4 -2.2 12.4 1.6 11.6 4.4 C6.5 1.2 -6.5 1.2 -11.6 4.4 C-12.4 1.6 -12.4 -2.2 -11.2 -5.5 Z" fill="#246D87" fill-opacity="0.92"/>
+      <!-- 中心中国红五角星 -->
+      <polygon points="0,-6.6 1.9,-2.0 6.8,-1.7 3.0,1.4 4.2,6.2 0,3.5 -4.2,6.2 -3.0,1.4 -6.8,-1.7 -1.9,-2.0" fill="#B52B2E" stroke="#FFFBF7" stroke-width="0.7" stroke-linejoin="round"/>
+      <!-- 皮球左上高光 -->
+      <ellipse cx="-4.8" cy="-7.2" rx="3.2" ry="1.6" transform="rotate(-25 -4.8 -7.2)" fill="#FFFDF8" fill-opacity="0.55"/>
+    </g>
+  </g>
+</svg>
