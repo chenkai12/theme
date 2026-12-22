@@ -6,7 +6,7 @@
 
 | 目录 | 显示名称 | 模式 | 说明 |
 | :--- | :--- | :--- | :--- |
-| `warm-pet-studio/` | 暖绒萌宠 | 浅色（`light`） | 源自暖奶油棚拍萌宠实景，内置三宠玩球封面动态 WebP 壁纸、左右分置留白聊天页动态 WebP 壁纸、极简暖金阅读栏微饰，以及取自雪纳瑞中国红毛衣、狸花琥珀与皮球釉蓝的高对比度浅色配色与代码高亮。 |
+| `warm-pet-studio/` | 暖绒萌宠 | 浅色 + 暗色（`light` / `dark`） | 源自暖奶油棚拍萌宠实景，提供浅色暖奶油与暗色暖夜可可双模式高对比度配色与代码高亮，内置三宠玩球封面动态 WebP 壁纸、左右分置留白聊天页动态 WebP 壁纸及极简阅读栏微饰。 |
 
 ## 在另一台电脑上使用
 
@@ -30,7 +30,7 @@
    }
    ```
 
-3. 刷新或重启 Antigravity，在插件页打开 **暖绒萌宠** 并点击 **Themes** 卡片上的 **应用（Apply）**（若当前为暗色外观，先切换到浅色模式）。
+3. 刷新或重启 Antigravity，在插件页打开 **暖绒萌宠** 并点击对应浅色/暗色 **Themes** 卡片上的 **应用（Apply）**。
 
 后续如果本仓库新增或更新了主题，只需在 `~/antigravity-themes` 目录执行一次 `git pull` 即可同步。
 
@@ -46,4 +46,4 @@
    - **Windows**：`%USERPROFILE%\.gemini\config\plugins\warm-pet-studio`
    - **macOS / Linux**：`~/.gemini/config/plugins/warm-pet-studio`
 
-3. 刷新或重启 Antigravity，在 **设置 > 外观 > 预设（Settings > Appearance > Preset）** 中切换到浅色模式并选择 **暖绒萌宠**。
+3. 刷新或重启 Antigravity，在 **设置 > 外观 > 预设（Settings > Appearance > Preset）** 中选择 **暖绒萌宠**（浅色/暗色模式均可匹配）。

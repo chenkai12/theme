@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!-- 极细纵向渐隐暗夜珊瑚红/暖金/釉蓝饰线（严格位于正文外侧 3rem 留白区） -->
+    <linearGradient id="petRailDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0686B" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#E0686B" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#E8BF6A" stop-opacity="0.18"/>
+      <stop offset="84%" stop-color="#7CC2DE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7CC2DE" stop-opacity="0"/>
+    </linearGradient>
+    <!-- 极淡左右深可可柔边（中央 93% 完全透明，确保正文与壁纸无遮挡） -->
+    <linearGradient id="petMistDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161210" stop-opacity="0.18"/>
+      <stop offset="3.5%" stop-color="#161210" stop-opacity="0"/>
+      <stop offset="96.5%" stop-color="#161210" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#161210" stop-opacity="0.18"/>
+    </linearGradient>
+    <!-- 迷你肉垫三点微标（暗夜暖光配色） -->
+    <g id="pawMarkDark">
+      <ellipse cx="0" cy="2.0" rx="2.7" ry="2.1" fill="#E0686B" fill-opacity="0.46"/>
+      <circle cx="-2.7" cy="-1.2" r="1.05" fill="#E8BF6A" fill-opacity="0.48"/>
+      <circle cx="0" cy="-2.2" r="1.05" fill="#E0686B" fill-opacity="0.48"/>
+      <circle cx="2.7" cy="-1.2" r="1.05" fill="#E8BF6A" fill-opacity="0.48"/>
+    </g>
+    <!-- 星星圆环皮球微标（暗夜釉蓝暖金） -->
+    <g id="starBallTickDark">
+      <circle cx="0" cy="0" r="4.8" fill="none" stroke="#7CC2DE" stroke-opacity="0.26" stroke-width="0.7"/>
+      <circle cx="0" cy="0" r="2.7" fill="none" stroke="#E8BF6A" stroke-opacity="0.38" stroke-width="0.7"/>
+      <polygon points="0,-1.9 0.55,-0.55 1.95,-0.55 0.85,0.35 1.25,1.7 0,0.9 -1.25,1.7 -0.85,0.35 -1.95,-0.55 -0.55,-0.55" fill="#E0686B" fill-opacity="0.50"/>
+    </g>
+  </defs>
+
+  <!-- 极淡左右深可可柔边 -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#petMistDark)"/>
+
+  <!-- 左侧阅读栏锚定细线与萌宠微标（1:1 非拉伸嵌套） -->
+  <svg x="0" y="0" width="36" height="100%" overflow="visible">
+    <line x1="14" y1="54" x2="14" y2="94%" stroke="url(#petRailDark)" stroke-width="0.85"/>
+    <use href="#pawMarkDark" x="14" y="34"/>
+    <circle cx="14" cy="98" r="1.1" fill="#E8BF6A" fill-opacity="0.34"/>
+    <use href="#starBallTickDark" x="14" y="176"/>
+  </svg>
+
+  <!-- 右侧阅读栏锚定细线与萌宠微标（1:1 非拉伸嵌套） -->
+  <svg x="100%" y="0" width="36" height="100%" overflow="visible">
+    <g transform="translate(-36, 0)">
+      <line x1="22" y1="54" x2="22" y2="94%" stroke="url(#petRailDark)" stroke-width="0.85"/>
+      <use href="#pawMarkDark" x="22" y="34"/>
+      <circle cx="22" cy="98" r="1.1" fill="#E8BF6A" fill-opacity="0.34"/>
+      <use href="#starBallTickDark" x="22" y="176"/>
+    </g>
+  </svg>
+</svg>
